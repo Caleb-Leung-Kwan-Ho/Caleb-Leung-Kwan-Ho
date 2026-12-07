@@ -31,9 +31,9 @@ I work on document processing, retrieval, and embedding pipelines, with an empha
 
 ## Current focus
 
-I study system design outside work and put what I learn into practice at IntellPro. Designing MCP monitoring tools, for example, gives me a chance to work through the trade-offs I’ve read about.
+I’m studying system design outside of work and exploring systems programming through C++. I want to understand how computers work at a lower level so I can recognize constraints I might overlook when working through a system design or drafting an ARD at work, such as MCP monitoring tools.
 
-I’m learning C++ to get hands-on experience with systems programming. I want to understand how source files become an executable and how a program uses memory when it runs.
+Over the next six months, I plan to go deeper into both areas so I can make better decisions about the backend and AI systems I build.
 
 ---
 
@@ -95,9 +95,9 @@ I’m learning C++ to get hands-on experience with systems programming. I want t
 <a id="zh-focus"></a>
 ## 目前重點
 
-我在工餘時間學習系統設計，並把學到的概念用在 IntellPro 的工作上。例如，設計 MCP 監察工具時，我會親自衡量不同方案，對平日讀到的設計取捨亦有更深的理解。
+我在工餘時間學習系統設計，並透過 C++ 探索系統編程。我想了解電腦底層的運作，好讓自己在工作上為 MCP 監察工具等項目設計系統或撰寫 ARD 時，能留意到原本可能忽略的限制。
 
-我學 C++ 是想累積系統編程的實作經驗，了解多個原始碼檔案如何變成一個可執行檔，以及程式執行時如何使用記憶體。
+未來六個月，我打算繼續深入學習這兩個範疇，以便在開發後端和 AI 系統時作出更好的決定。
 
 ---
 
@@ -160,9 +160,9 @@ document processing、retrieval、embedding pipelines に取り組み、信頼�
 <a id="ja-focus"></a>
 ## 現在の取り組み
 
-業務外でシステム設計を学び、IntellPro の仕事で実践しています。MCP のモニタリングツールの設計はその一例です。実際に選択肢を比較すると、学んできた設計上のトレードオフへの理解が深まります。
+業務外でシステム設計を学び、C++ を通じてシステムプログラミングにも取り組んでいます。コンピューターの低レベルな仕組みを理解し、仕事で MCP のモニタリングツールなどを設計したり、ARD を書いたりする際に、見落としがちな制約に気づけるようになりたいと考えています。
 
-システムプログラミングを実践しながらプログラムの仕組みを深く理解したいと思い、C++ を学んでいます。複数のソースファイルが一つの実行ファイルになるまでの流れや、プログラムが実行時にどうメモリを使うのかに関心があります。
+今後半年間はこの二つの分野への理解を深め、バックエンドや AI システムを開発する際の判断に生かしていくつもりです。
 
 ---
 
