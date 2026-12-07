@@ -31,7 +31,9 @@ I work on document processing, retrieval, and embedding pipelines, with an empha
 
 ## Current focus
 
-At IntellPro, I’m working on the system design for MCP monitoring tools. I’m also learning C++.
+I study system design outside work and put what I learn into practice at IntellPro. Designing MCP monitoring tools, for example, gives me a chance to work through the trade-offs I’ve read about.
+
+I’m learning C++ to get hands-on experience with systems programming. I want to understand how source files become an executable and how a program uses memory when it runs.
 
 ---
 
@@ -93,7 +95,9 @@ At IntellPro, I’m working on the system design for MCP monitoring tools. I’m
 <a id="zh-focus"></a>
 ## 目前重點
 
-我目前在 IntellPro 做 MCP 監察工具的系統設計，亦正在學習 C++。
+我在工餘時間學習系統設計，並把學到的概念用在 IntellPro 的工作上。例如，設計 MCP 監察工具時，我會親自衡量不同方案，對平日讀到的設計取捨亦有更深的理解。
+
+我學 C++ 是想累積系統編程的實作經驗，了解多個原始碼檔案如何變成一個可執行檔，以及程式執行時如何使用記憶體。
 
 ---
 
@@ -156,7 +160,9 @@ document processing、retrieval、embedding pipelines に取り組み、信頼�
 <a id="ja-focus"></a>
 ## 現在の取り組み
 
-IntellPro では MCP モニタリングツールのシステム設計に取り組んでいます。C++ も学んでいます。
+業務外でシステム設計を学び、IntellPro の仕事で実践しています。MCP のモニタリングツールの設計はその一例です。実際に選択肢を比較すると、学んできた設計上のトレードオフへの理解が深まります。
+
+システムプログラミングを実践しながらプログラムの仕組みを深く理解したいと思い、C++ を学んでいます。複数のソースファイルが一つの実行ファイルになるまでの流れや、プログラムが実行時にどうメモリを使うのかに関心があります。
 
 ---
 
